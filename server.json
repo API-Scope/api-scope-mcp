@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.API-Scope/api-scope-mcp",
+  "title": "API Scope — Live B2B Leads, ATS Jobs, Ads & Trends",
+  "description": "MCP server for 500K+ live ATS jobs, 50K+ Shopify/WooCommerce stores, 100K+ domain tech stacks & MX contacts, Google Ads creatives, and 40-geo Google Trends.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/api_scope",
+  "repository": {
+    "url": "https://github.com/API-Scope/api-scope-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "api-scope-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API token (free tier includes $5/mo credits at https://console.apify.com/settings/integrations)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

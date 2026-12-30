@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-scope-mcp"
+version = "1.0.0"
+description = "Model Context Protocol (MCP) server for 500K+ live ATS jobs, 50K+ Shopify/WooCommerce store leads, 100K+ domain tech stacks & MX contacts, Google Ads creatives, and 40-geo Google Trends."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "API Scope" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "b2b-leads",
+  "ats-jobs",
+  "shopify-leads",
+  "tech-stack",
+  "google-ads",
+  "google-trends",
+  "apify",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "mcp>=1.2.0",
+  "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://apify.com/api_scope"
+Repository = "https://github.com/API-Scope/api-scope-mcp"
+Issues = "https://github.com/API-Scope/api-scope-mcp/issues"
+
+[project.scripts]
+api-scope-mcp = "api_scope_mcp:main"
+
+[tool.setuptools]
+py-modules = ["api_scope_mcp"]
