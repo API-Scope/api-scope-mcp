@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/downloads/)
 [![Apify Store](https://img.shields.io/badge/Apify-API%20Scope-00C271.svg)](https://apify.com/api_scope)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-api-scope-api-scope-mcp-e3afee50/badge.svg)](https://www.tensorblock.co/mcp/servers/github-api-scope-api-scope-mcp-e3afee50)
+
 
 An open-source **Model Context Protocol (MCP)** server (`stdio` + Docker) connecting **Claude Desktop**, **Cursor**, **Windsurf**, and custom AI agents to **5 pre-indexed, zero-proxy live market-intelligence datasets** hosted on [Apify](https://apify.com/api_scope):
 
